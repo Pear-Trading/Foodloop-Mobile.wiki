@@ -122,9 +122,9 @@ On a failure this expects a response of:
 ```JSON
 {
   "success": false,
-  "status": "403"
 }
 ```
+And an HTML 403 status error.
 **OR**
 ```JSON
 {
