@@ -22,7 +22,7 @@ On a failure this expects a response of:
 ```JSON
 {
   "success": false,
-  message: 'Token is invalid or has already been used'
+  "message": 'Token is invalid or has already been used'
 }
 ```
 
@@ -54,14 +54,14 @@ On a failure this expects a response of:
 ```JSON
 {
   "success": false,
-  message: 'Username not recognised, has your token expired?'
+  "message": 'Username not recognised, has your token expired?'
 }
 ```
 **OR**
 ```JSON
 {
   "success": false,
-  message: 'Token has already been used?'
+  "message": 'Token has already been used?'
 }
 ```
 
@@ -90,14 +90,14 @@ On a failure this expects a response of:
 ```JSON
 {
   "success": false,
-  message: 'Username not recognised, has your token expired?'
+  "message": 'Username not recognised, has your token expired?'
 }
 ```
 **OR**
 ```JSON
 {
   "success": false,
-  message: 'Token has not been used yet!'
+  "message": 'Token has not been used yet!'
 }
 ```
 
@@ -129,6 +129,6 @@ And an HTML 403 status error.
 ```JSON
 {
   "success": false,
-  message: 'Wrong image extension!'
+  "message": 'Wrong image extension!'
 }
 ```
