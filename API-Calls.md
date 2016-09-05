@@ -54,7 +54,7 @@ On a failure this expects a response of:
 ```JSON
 {
   "success": false,
-  "message": 'Username not recognised, has your token expired?'
+  "message": "Username not recognised, has your token expired?"
 }
 ```
 **OR**
