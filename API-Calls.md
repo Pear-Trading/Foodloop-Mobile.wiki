@@ -22,7 +22,7 @@ On a failure this expects a response of:
 ```JSON
 {
   "success": false,
-  "message": "Token is invalid or has already been used"
+  message: "Token is invalid or has already been used"
 }
 ```
 
@@ -129,6 +129,6 @@ On a failure this expects a response of:
 ```JSON
 {
   "success": false,
-  "message": "Wrong image extension!"
+  message: "Wrong image extension!"
 }
 ```
